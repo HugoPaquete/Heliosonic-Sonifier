@@ -366,21 +366,68 @@ If you use this work, please cite it (see [`CITATION.cff`](CITATION.cff)):
 
 ## Funding
 
-This work is funded by national funds through **FCT — Fundação para a Ciência e
-a Tecnologia** within the scope of:
+The HELIOSONIC Sonifier was developed within the research project
+**AI as Catalyst: Transformative Impacts on Digital Performance,
+Computer Music, and Cultural Creativity** (2026–2029).
 
-- **2024.09158.CEECIND** — *AI as Catalyst: Transformative Impacts on Digital
-  Performance, Computational Music, and Cultural Creativity* (2026–2029)
-- **CEEC-FCT grant No. 2026-HELIOSONIC**
+This research is funded by national funds through the
+**FCT — Fundação para a Ciência e a Tecnologia**,
+under the Individual Scientific Employment Stimulus
+(CEEC Individual), reference **2024.09158.CEECIND**.
+
+**Host institution:** INET-md / University of Aveiro.
+
+**Principal Investigator:** Hugo Paquete.
 
 
-## License
+## License and Intellectual Property
 
-**GNU General Public License v3.0** — © 2026 Hugo Paquete. All rights reserved.
+**Copyright © 2026 Hugo Paquete.**
 
-- ✅ Permitted: academic research, artistic creation, education
-- ❌ Prohibited: commercial use without permission, reverse engineering, AI training without permission
+### Public Documentation
 
+The original written documentation in this repository is licensed under the
+**Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+(CC BY-NC-ND 4.0)**, except where otherwise indicated.
+
+License: https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+### Software and Source Code
+
+The HELIOSONIC Sonifier is an experimental computational instrument
+developed by Hugo Paquete within the research project
+*AI as Catalyst: Transformative Impacts on Digital Performance,
+Computer Music, and Cultural Creativity*
+(FCT 2024.09158.CEECIND).
+
+The source code, executables, and associated software components
+are not publicly distributed through this repository.
+
+**No software license is granted through this documentation repository.**
+
+Any future distribution or licensing of the software will be subject
+to applicable intellectual property rights, funding conditions,
+and specific agreements.
+
+### Images and Audiovisual Materials
+
+Images, photographs, and audiovisual materials are subject to
+their respective copyright and licensing conditions.
+
+Unless explicitly stated otherwise, these materials are not covered
+by the Creative Commons license applied to the written documentation.
+
+### Open Science and Research Documentation
+
+This repository provides public access to the conceptual framework,
+system architecture, research methodologies, and documented results
+of the HELIOSONIC Sonifier.
+
+Its purpose is to support scientific communication, methodological
+transparency, and the dissemination of artistic research.
+
+Public access to this documentation does not imply unrestricted
+access to the software implementation.
 ---
 
 ## Contact
